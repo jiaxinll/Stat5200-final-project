@@ -1,0 +1,26 @@
+\begin{tabular}{lcccccc}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) & (6) \\
+\midrule
+Gasoline price (\$/gal) & 0.459*** & 0.110*** & 0.109*** & 0.040 & 0.059*** & 0.201*** \\
+ & (0.081) & (0.038) & (0.035) & (0.038) & (0.016) & (0.048) \\
+Electricity price (cents/kWh) & 0.048*** & -0.006 & -0.010 & -0.009 & -0.016 & -0.008 \\
+ & (0.011) & (0.031) & (0.029) & (0.029) & (0.020) & (0.028) \\
+Hybrid share of fleet (\%, $t-1$) &  &  & -0.036 & -0.035 & -0.329** & -0.032 \\
+ &  &  & (0.165) & (0.165) & (0.129) & (0.163) \\
+Log registered vehicles ($t-1$) &  &  & -1.966** & -1.968** & -0.613 & -1.935** \\
+ &  &  & (0.969) & (0.968) & (0.819) & (0.961) \\
+\midrule
+ZIP FE &  & Yes & Yes & Yes & Yes & Yes \\
+Year FE &  & Yes & Yes & Yes &  &  \\
+Quarter-of-year FE &  & Yes & Yes & Yes & Yes & Yes \\
+County $\times$ year FE &  &  &  &  & Yes &  \\
+Cubic time trend &  &  &  &  &  & Yes \\
+2020Q2 (COVID) indicator &  &  &  & Yes & Yes & Yes \\
+Implied $\gamma$ & -1.39 & 0.71 & 1.17 & 3.03 & 3.54 & 0.50 \\
+  & (0.45) & (3.87) & (3.74) & (11.42) & (4.38) & (1.82) \\
+Mean of outcome & 0.75 & 0.75 & 0.75 & 0.75 & 0.75 & 0.75 \\
+Observations & 48,960 & 48,960 & 48,960 & 48,960 & 48,960 & 48,960 \\
+Within $R^2$ & 0.173 & 0.002 & 0.023 & 0.027 & 0.042 & 0.421 \\
+\bottomrule
+\end{tabular}

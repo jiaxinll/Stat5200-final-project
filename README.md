@@ -9,13 +9,15 @@ revisits the question studied in
 
 and asks whether **higher gasoline prices encourage**, and **higher electricity
 prices discourage**, purchases of battery electric vehicles (BEVs) in
-California. The paper's EV registration and gasoline price data are
-proprietary, so this project rebuilds the analysis from public data only: a
-balanced panel of 1,360 ZIP codes over 36 quarters (2014Q1–2022Q4, 48,960
-observations) that covers 96.5% of new BEV sales in the state. It estimates
-fixed-effects models of BEV sales per 1,000 registered vehicles, measures how
-much price variation each set of fixed effects leaves for identification, and
-compares BEVs with plug-in hybrids (PHEVs) and rural with urban ZIP codes.
+California. The paper uses DMV registrations and station-level gasoline prices for census
+block groups in 2014–2017, while this project uses a dataset of 1,360 ZIP
+codes over 2014–2022 (48,960 ZIP-quarters, 96.5% of the state's new BEV
+sales). The longer window adds the 2022 gasoline price spike and the sharp
+divergence of utility electricity rates after 2019. Because public gasoline
+prices barely differ across regions, the project also shows explicitly how
+much price variation each model leaves for identification, compares ZIP codes
+in the same county served by different utilities, and tests whether rural and
+urban ZIP codes respond differently.
 
 **Main findings**
 

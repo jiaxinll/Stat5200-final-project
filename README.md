@@ -1,6 +1,6 @@
 # Do energy prices drive electric vehicle adoption in California?
 
-Code for my STAT 5200 final project (Jiaxin Liu, Fall 2026). The project
+STAT 5200 final project of Jiaxin Liu, Fall 2026. The project
 revisits the question studied in
 
 > Bushnell, J. B., Muehlegger, E., and Rapson, D. S. (2022). "Energy prices and
